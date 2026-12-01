@@ -1,160 +1,160 @@
 {
   "mode": "qlib",
-  "updated_at": "2026-11-30T18:16:30.496134+08:00",
+  "updated_at": "2026-12-02T01:51:07.165113+08:00",
   "h5": [
     {
       "code": "SH688521",
       "name": "芯原股份",
-      "rank_score": 0.1443
+      "rank_score": 0.0969
     },
     {
       "code": "SH603986",
       "name": "兆易创新",
-      "rank_score": 0.1272
-    },
-    {
-      "code": "SH600183",
-      "name": "生益科技",
-      "rank_score": 0.1257
-    },
-    {
-      "code": "SZ000977",
-      "name": "浪潮信息",
-      "rank_score": 0.1172
-    },
-    {
-      "code": "SZ301308",
-      "name": "江波龙",
-      "rank_score": 0.1139
+      "rank_score": 0.0892
     },
     {
       "code": "SZ002353",
       "name": "杰瑞股份",
-      "rank_score": 0.11
-    },
-    {
-      "code": "SZ002384",
-      "name": "东山精密",
-      "rank_score": 0.1044
-    },
-    {
-      "code": "SZ002837",
-      "name": "英维克",
-      "rank_score": 0.0943
-    },
-    {
-      "code": "SZ300408",
-      "name": "三环集团",
-      "rank_score": 0.0942
-    },
-    {
-      "code": "SZ000988",
-      "name": "华工科技",
-      "rank_score": 0.087
-    }
-  ],
-  "h10": [
-    {
-      "code": "SH603986",
-      "name": "兆易创新",
-      "rank_score": 0.2046
-    },
-    {
-      "code": "SH688521",
-      "name": "芯原股份",
-      "rank_score": 0.1935
-    },
-    {
-      "code": "SH600183",
-      "name": "生益科技",
-      "rank_score": 0.1793
+      "rank_score": 0.0844
     },
     {
       "code": "SZ000977",
       "name": "浪潮信息",
-      "rank_score": 0.1702
+      "rank_score": 0.0773
     },
     {
       "code": "SZ002837",
       "name": "英维克",
-      "rank_score": 0.1644
-    },
-    {
-      "code": "SZ002384",
-      "name": "东山精密",
-      "rank_score": 0.1591
-    },
-    {
-      "code": "SZ300476",
-      "name": "胜宏科技",
-      "rank_score": 0.1471
-    },
-    {
-      "code": "SZ002353",
-      "name": "杰瑞股份",
-      "rank_score": 0.1419
-    },
-    {
-      "code": "SZ000657",
-      "name": "中钨高新",
-      "rank_score": 0.1414
-    },
-    {
-      "code": "SZ300408",
-      "name": "三环集团",
-      "rank_score": 0.1397
-    }
-  ],
-  "h20": [
-    {
-      "code": "SH603986",
-      "name": "兆易创新",
-      "rank_score": 0.1656
-    },
-    {
-      "code": "SZ002837",
-      "name": "英维克",
-      "rank_score": 0.1605
-    },
-    {
-      "code": "SH688521",
-      "name": "芯原股份",
-      "rank_score": 0.149
+      "rank_score": 0.0759
     },
     {
       "code": "SH600160",
       "name": "巨化股份",
-      "rank_score": 0.1379
+      "rank_score": 0.0744
     },
     {
-      "code": "SH603260",
-      "name": "合盛硅业",
-      "rank_score": 0.1302
+      "code": "SZ300476",
+      "name": "胜宏科技",
+      "rank_score": 0.066
     },
     {
-      "code": "SZ001280",
-      "name": "中国铀业",
-      "rank_score": 0.1279
+      "code": "SH601868",
+      "name": "中国能建",
+      "rank_score": 0.0657
     },
     {
-      "code": "SZ000657",
-      "name": "中钨高新",
-      "rank_score": 0.1277
+      "code": "SH603993",
+      "name": "洛阳钼业",
+      "rank_score": 0.0646
+    },
+    {
+      "code": "SZ300308",
+      "name": "中际旭创",
+      "rank_score": 0.0642
+    }
+  ],
+  "h10": [
+    {
+      "code": "SH688521",
+      "name": "芯原股份",
+      "rank_score": 0.1472
     },
     {
       "code": "SZ000977",
       "name": "浪潮信息",
-      "rank_score": 0.1227
+      "rank_score": 0.1422
     },
     {
-      "code": "SH600489",
-      "name": "中金黄金",
-      "rank_score": 0.1214
+      "code": "SZ002837",
+      "name": "英维克",
+      "rank_score": 0.1297
+    },
+    {
+      "code": "SH600160",
+      "name": "巨化股份",
+      "rank_score": 0.1174
+    },
+    {
+      "code": "SH603986",
+      "name": "兆易创新",
+      "rank_score": 0.1174
+    },
+    {
+      "code": "SZ300308",
+      "name": "中际旭创",
+      "rank_score": 0.1094
     },
     {
       "code": "SZ002353",
       "name": "杰瑞股份",
-      "rank_score": 0.1194
+      "rank_score": 0.1074
+    },
+    {
+      "code": "SZ300476",
+      "name": "胜宏科技",
+      "rank_score": 0.1023
+    },
+    {
+      "code": "SH600183",
+      "name": "生益科技",
+      "rank_score": 0.1001
+    },
+    {
+      "code": "SZ300502",
+      "name": "新易盛",
+      "rank_score": 0.0977
+    }
+  ],
+  "h20": [
+    {
+      "code": "SH601818",
+      "name": "光大银行",
+      "rank_score": 0.1181
+    },
+    {
+      "code": "SH688521",
+      "name": "芯原股份",
+      "rank_score": 0.1131
+    },
+    {
+      "code": "SH600900",
+      "name": "长江电力",
+      "rank_score": 0.1033
+    },
+    {
+      "code": "SH601018",
+      "name": "宁波港",
+      "rank_score": 0.1007
+    },
+    {
+      "code": "SH601166",
+      "name": "兴业银行",
+      "rank_score": 0.098
+    },
+    {
+      "code": "SH600015",
+      "name": "华夏银行",
+      "rank_score": 0.0939
+    },
+    {
+      "code": "SH600019",
+      "name": "宝钢股份",
+      "rank_score": 0.0933
+    },
+    {
+      "code": "SH600926",
+      "name": "杭州银行",
+      "rank_score": 0.0931
+    },
+    {
+      "code": "SH600660",
+      "name": "福耀玻璃",
+      "rank_score": 0.0842
+    },
+    {
+      "code": "SH601838",
+      "name": "成都银行",
+      "rank_score": 0.0829
     }
   ],
   "feature_importance": {
@@ -287,8 +287,8 @@
   },
   "error": null,
   "train_start": "2020-01-01",
-  "train_end": "2026-10-01",
-  "pred_start": "2026-10-31",
-  "pred_end": "2026-11-30",
-  "pred_date": "2026-11-27"
+  "train_end": "2026-10-03",
+  "pred_start": "2026-11-02",
+  "pred_end": "2026-12-02",
+  "pred_date": "2026-12-01"
 }
