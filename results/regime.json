@@ -1,147 +1,142 @@
 {
-  "updated_at": "2026-12-03T07:08:05.916709+08:00",
+  "updated_at": "2026-12-04T10:22:17.517116+08:00",
   "current_regime": "震荡 Sideways",
   "current_state": 0,
   "history": [
     {
-      "date": "2025-02-06",
+      "date": "2025-02-07",
       "state": 1,
       "regime": "牛市 Bull"
-    },
-    {
-      "date": "2025-02-07",
-      "state": 0,
-      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-02-10",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-02-11",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-02-12",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-02-13",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-02-14",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-02-17",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-02-18",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-02-19",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-02-20",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-02-21",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-02-24",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-02-25",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-02-26",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-02-27",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-02-28",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-03-03",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-03-04",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-03-05",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-03-06",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-03-07",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-03-10",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-03-11",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-03-12",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-03-13",
-      "state": 0,
-      "regime": "震荡 Sideways"
-    },
-    {
-      "date": "2025-03-14",
       "state": 1,
       "regime": "牛市 Bull"
     },
     {
-      "date": "2025-03-17",
+      "date": "2025-03-14",
       "state": 0,
       "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2025-03-17",
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-03-18",
@@ -210,43 +205,43 @@
     },
     {
       "date": "2025-04-07",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-04-08",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-04-09",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-04-10",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-04-11",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-04-14",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-04-15",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-04-16",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-04-17",
@@ -310,388 +305,388 @@
     },
     {
       "date": "2025-05-08",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-05-09",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-05-12",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-05-13",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-05-14",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-05-15",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-05-16",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-05-19",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-05-20",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-05-21",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-05-22",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-05-23",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-05-26",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-05-27",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-05-28",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-05-29",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-05-30",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-03",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-04",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-05",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-06",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-09",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-10",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-11",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-12",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-13",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-16",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-17",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-18",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-19",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-20",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-23",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-24",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-25",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-26",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-06-27",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-06-30",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-01",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-02",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-03",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-04",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-07",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-08",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-09",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-10",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-11",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-14",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-15",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-16",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-17",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-18",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-21",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-22",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-23",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-24",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-25",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-28",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-29",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-07-30",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-07-31",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-08-01",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-08-04",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-08-05",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-08-06",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-08-07",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-08-08",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-08-11",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-08-12",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-08-13",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-08-14",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-08-15",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-08-18",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-08-19",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-08-20",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-08-21",
-      "state": 0,
-      "regime": "震荡 Sideways"
-    },
-    {
-      "date": "2025-08-22",
       "state": 1,
       "regime": "牛市 Bull"
     },
     {
-      "date": "2025-08-25",
+      "date": "2025-08-22",
       "state": 0,
       "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2025-08-25",
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-08-26",
@@ -850,163 +845,163 @@
     },
     {
       "date": "2025-10-16",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-10-17",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-10-20",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-10-21",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-10-22",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-10-23",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-10-24",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-10-27",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-10-28",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-10-29",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-10-30",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-10-31",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-11-03",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-04",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-11-05",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-06",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-11-07",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-10",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-11-11",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-12",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-11-13",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-14",
-      "state": 1,
-      "regime": "牛市 Bull"
-    },
-    {
-      "date": "2025-11-17",
       "state": 0,
       "regime": "震荡 Sideways"
     },
     {
-      "date": "2025-11-18",
+      "date": "2025-11-17",
       "state": 1,
       "regime": "牛市 Bull"
     },
     {
+      "date": "2025-11-18",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
       "date": "2025-11-19",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-20",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-21",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-11-24",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-25",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-11-26",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-11-27",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-11-28",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-12-01",
@@ -1060,178 +1055,178 @@
     },
     {
       "date": "2025-12-15",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-12-16",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-12-17",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-12-18",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-12-19",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-12-22",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-12-23",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-12-24",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-12-25",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-12-26",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-12-29",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2025-12-30",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2025-12-31",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-05",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-06",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-07",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-08",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-09",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-12",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-13",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-14",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-15",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-16",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-19",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-20",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-21",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-22",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-23",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-26",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-27",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-28",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-01-29",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-01-30",
-      "state": 0,
-      "regime": "震荡 Sideways"
-    },
-    {
-      "date": "2026-02-02",
       "state": 1,
       "regime": "牛市 Bull"
     },
     {
-      "date": "2026-02-03",
+      "date": "2026-02-02",
       "state": 0,
       "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-02-03",
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-02-04",
@@ -1350,83 +1345,83 @@
     },
     {
       "date": "2026-03-17",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-03-18",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-03-19",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-03-20",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-03-23",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-03-24",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-03-25",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-03-26",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-03-27",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-03-30",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-03-31",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-04-01",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-04-02",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-04-03",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-04-07",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-04-08",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-04-09",
@@ -1540,118 +1535,118 @@
     },
     {
       "date": "2026-05-14",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 2,
+      "regime": "熊市 Bear"
     },
     {
       "date": "2026-05-15",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-05-18",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-05-19",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-05-20",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-05-21",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-05-22",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-05-25",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-05-26",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-05-27",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-05-28",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-05-29",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-06-01",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-06-02",
-      "state": 1,
-      "regime": "牛市 Bull"
-    },
-    {
-      "date": "2026-06-03",
       "state": 0,
       "regime": "震荡 Sideways"
     },
     {
-      "date": "2026-06-04",
+      "date": "2026-06-03",
       "state": 1,
       "regime": "牛市 Bull"
     },
     {
+      "date": "2026-06-04",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
       "date": "2026-06-05",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-06-08",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-06-09",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-06-10",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-06-11",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-06-12",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-06-15",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-06-16",
@@ -1675,218 +1670,218 @@
     },
     {
       "date": "2026-06-23",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 2,
+      "regime": "熊市 Bear"
     },
     {
       "date": "2026-06-24",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-06-25",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-06-26",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-06-29",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-06-30",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-01",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-02",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-03",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-06",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-07",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-08",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-09",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-10",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-13",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-14",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-15",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-16",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-17",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-20",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-21",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-22",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-23",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-24",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-27",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-28",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-29",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-07-30",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-07-31",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-08-03",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-08-04",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-08-05",
-      "state": 2,
-      "regime": "熊市 Bear"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-08-06",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-08-07",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-08-10",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-08-11",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-08-12",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-08-13",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-08-14",
-      "state": 0,
-      "regime": "震荡 Sideways"
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-08-17",
-      "state": 1,
-      "regime": "牛市 Bull"
+      "state": 0,
+      "regime": "震荡 Sideways"
     },
     {
       "date": "2026-08-18",
-      "state": 0,
-      "regime": "震荡 Sideways"
-    },
-    {
-      "date": "2026-08-19",
       "state": 1,
       "regime": "牛市 Bull"
     },
     {
-      "date": "2026-08-20",
+      "date": "2026-08-19",
       "state": 0,
       "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-08-20",
+      "state": 1,
+      "regime": "牛市 Bull"
     },
     {
       "date": "2026-08-21",
@@ -2015,216 +2010,221 @@
     },
     {
       "date": "2026-09-28",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-09-29",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-09-30",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-08",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-09",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-12",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-13",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-14",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-15",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-16",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-19",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-20",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-21",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-22",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-23",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-26",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-27",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-28",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-29",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-10-30",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-02",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-03",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-04",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-05",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-06",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-09",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-10",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-11",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-12",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-13",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-16",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-17",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-18",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-19",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-20",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-23",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-24",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-25",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-26",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-27",
-      "state": 2,
-      "regime": "熊市 Bear"
-    },
-    {
-      "date": "2026-11-30",
       "state": 0,
       "regime": "震荡 Sideways"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-09-29",
       "state": 1,
       "regime": "牛市 Bull"
     },
     {
+      "date": "2026-09-30",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-08",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-10-09",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-12",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-10-13",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-14",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-10-15",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-16",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-10-19",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-20",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-10-21",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-22",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-10-23",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-26",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-10-27",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-28",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-10-29",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-10-30",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-02",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-03",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-04",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-05",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-06",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-09",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-10",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-11",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-12",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-13",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-16",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-17",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-18",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-19",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-20",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-23",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-24",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-25",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-26",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-11-27",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
+      "date": "2026-11-30",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-12-01",
+      "state": 0,
+      "regime": "震荡 Sideways"
+    },
+    {
       "date": "2026-12-02",
+      "state": 1,
+      "regime": "牛市 Bull"
+    },
+    {
+      "date": "2026-12-03",
       "state": 0,
       "regime": "震荡 Sideways"
     }
@@ -2233,43 +2233,43 @@
     {
       "state": 0,
       "regime": "震荡 Sideways",
-      "mean_ret": 0.18612781588225114,
-      "mean_rv": 0.15656719100300212,
-      "days": 172,
-      "pct": 38.7
+      "mean_ret": -0.6496064999284329,
+      "mean_rv": 0.1866678173005284,
+      "days": 215,
+      "pct": 48.3
     },
     {
       "state": 1,
       "regime": "牛市 Bull",
-      "mean_ret": 0.4383956034548381,
-      "mean_rv": 0.15974211911184275,
-      "days": 172,
-      "pct": 38.7
+      "mean_ret": 0.829990232972767,
+      "mean_rv": 0.17892134214708957,
+      "days": 228,
+      "pct": 51.2
     },
     {
       "state": 2,
       "regime": "熊市 Bear",
-      "mean_ret": -0.6497240106725927,
-      "mean_rv": 0.26364667752594956,
-      "days": 101,
-      "pct": 22.7
+      "mean_ret": -6.722360880103835,
+      "mean_rv": 0.2948863492702986,
+      "days": 2,
+      "pct": 0.4
     }
   ],
   "transition_matrix": [
     [
-      0.001157487079618225,
-      0.9988417589966738,
-      7.53923707874829e-07
+      0.010789070526918054,
+      0.9892108556245546,
+      7.384852744579331e-08
     ],
     [
-      0.9564899589912591,
-      0.006415728879392447,
-      0.03709431212934843
+      0.8570371139611304,
+      0.13284967706027548,
+      0.010113208978594196
     ],
     [
-      0.061362190479624816,
-      0.00014722310161928277,
-      0.9384905864187558
+      0.9999997355277641,
+      2.644722359613356e-07,
+      0.0
     ]
   ],
   "error": null
