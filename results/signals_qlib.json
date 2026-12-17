@@ -1,160 +1,160 @@
 {
   "mode": "qlib",
-  "updated_at": "2026-12-16T20:44:51.453112+08:00",
+  "updated_at": "2026-12-17T15:36:26.391853+08:00",
   "h5": [
-    {
-      "code": "SZ301377",
-      "name": "鼎泰高科",
-      "rank_score": 0.1016
-    },
     {
       "code": "SH688521",
       "name": "芯原股份",
-      "rank_score": 0.0783
+      "rank_score": 0.1165
     },
     {
-      "code": "SH600183",
-      "name": "生益科技",
-      "rank_score": 0.0752
+      "code": "SZ301377",
+      "name": "鼎泰高科",
+      "rank_score": 0.0988
     },
     {
-      "code": "SZ300857",
-      "name": "协创数据",
-      "rank_score": 0.0666
+      "code": "SH600406",
+      "name": "国电南瑞",
+      "rank_score": 0.0651
     },
     {
-      "code": "SZ002008",
-      "name": "大族激光",
-      "rank_score": 0.0602
-    },
-    {
-      "code": "SH600015",
-      "name": "华夏银行",
-      "rank_score": 0.057
-    },
-    {
-      "code": "SH601816",
-      "name": "京沪高铁",
-      "rank_score": 0.057
-    },
-    {
-      "code": "SH601818",
-      "name": "光大银行",
-      "rank_score": 0.0558
+      "code": "SH601825",
+      "name": "沪农商行",
+      "rank_score": 0.0592
     },
     {
       "code": "SZ002938",
       "name": "鹏鼎控股",
-      "rank_score": 0.0557
+      "rank_score": 0.058
     },
     {
-      "code": "SZ300661",
-      "name": "圣邦股份",
-      "rank_score": 0.0551
+      "code": "SH600674",
+      "name": "川投能源",
+      "rank_score": 0.057
+    },
+    {
+      "code": "SZ300857",
+      "name": "协创数据",
+      "rank_score": 0.0566
+    },
+    {
+      "code": "SH600015",
+      "name": "华夏银行",
+      "rank_score": 0.0538
+    },
+    {
+      "code": "SH688783",
+      "name": "西安奕材",
+      "rank_score": 0.0536
+    },
+    {
+      "code": "SH601669",
+      "name": "中国电建",
+      "rank_score": 0.0499
     }
   ],
   "h10": [
     {
       "code": "SZ301377",
       "name": "鼎泰高科",
-      "rank_score": 0.092
-    },
-    {
-      "code": "SZ300502",
-      "name": "新易盛",
-      "rank_score": 0.0716
-    },
-    {
-      "code": "SZ002384",
-      "name": "东山精密",
-      "rank_score": 0.066
-    },
-    {
-      "code": "SH603228",
-      "name": "景旺电子",
-      "rank_score": 0.065
-    },
-    {
-      "code": "SH688521",
-      "name": "芯原股份",
-      "rank_score": 0.0636
-    },
-    {
-      "code": "SH601872",
-      "name": "招商轮船",
-      "rank_score": 0.0624
+      "rank_score": 0.0753
     },
     {
       "code": "SH601825",
       "name": "沪农商行",
-      "rank_score": 0.0615
+      "rank_score": 0.0732
     },
     {
-      "code": "SH601818",
-      "name": "光大银行",
-      "rank_score": 0.0611
+      "code": "SZ002142",
+      "name": "宁波银行",
+      "rank_score": 0.0644
+    },
+    {
+      "code": "SH601669",
+      "name": "中国电建",
+      "rank_score": 0.062
+    },
+    {
+      "code": "SH600919",
+      "name": "江苏银行",
+      "rank_score": 0.0573
+    },
+    {
+      "code": "SH601018",
+      "name": "宁波港",
+      "rank_score": 0.0553
     },
     {
       "code": "SH600018",
       "name": "上港集团",
-      "rank_score": 0.0607
+      "rank_score": 0.0544
     },
     {
-      "code": "SZ300394",
-      "name": "天孚通信",
-      "rank_score": 0.0602
+      "code": "SH688521",
+      "name": "芯原股份",
+      "rank_score": 0.0539
+    },
+    {
+      "code": "SH601088",
+      "name": "中国神华",
+      "rank_score": 0.0539
+    },
+    {
+      "code": "SZ002384",
+      "name": "东山精密",
+      "rank_score": 0.0531
     }
   ],
   "h20": [
     {
       "code": "SH600660",
       "name": "福耀玻璃",
-      "rank_score": 0.1078
+      "rank_score": 0.1123
     },
     {
-      "code": "SZ000001",
-      "name": "平安银行",
-      "rank_score": 0.0921
+      "code": "SH601328",
+      "name": "交通银行",
+      "rank_score": 0.1002
     },
     {
       "code": "SH601018",
       "name": "宁波港",
-      "rank_score": 0.0886
-    },
-    {
-      "code": "SH601009",
-      "name": "南京银行",
-      "rank_score": 0.0818
-    },
-    {
-      "code": "SH601998",
-      "name": "中信银行",
-      "rank_score": 0.0804
-    },
-    {
-      "code": "SZ000651",
-      "name": "格力电器",
-      "rank_score": 0.08
+      "rank_score": 0.0857
     },
     {
       "code": "SH600519",
       "name": "贵州茅台",
-      "rank_score": 0.0716
+      "rank_score": 0.0853
     },
     {
-      "code": "SH600585",
-      "name": "海螺水泥",
-      "rank_score": 0.0682
+      "code": "SZ000001",
+      "name": "平安银行",
+      "rank_score": 0.0852
     },
     {
-      "code": "SH601872",
-      "name": "招商轮船",
-      "rank_score": 0.0676
+      "code": "SH601998",
+      "name": "中信银行",
+      "rank_score": 0.0777
     },
     {
-      "code": "SH600019",
-      "name": "宝钢股份",
-      "rank_score": 0.0663
+      "code": "SZ000157",
+      "name": "中联重科",
+      "rank_score": 0.0747
+    },
+    {
+      "code": "SH601009",
+      "name": "南京银行",
+      "rank_score": 0.074
+    },
+    {
+      "code": "SZ000651",
+      "name": "格力电器",
+      "rank_score": 0.0707
+    },
+    {
+      "code": "SZ002142",
+      "name": "宁波银行",
+      "rank_score": 0.0681
     }
   ],
   "feature_importance": {
@@ -287,8 +287,8 @@
   },
   "error": null,
   "train_start": "2020-01-01",
-  "train_end": "2026-10-17",
-  "pred_start": "2026-11-16",
-  "pred_end": "2026-12-16",
-  "pred_date": "2026-12-15"
+  "train_end": "2026-10-18",
+  "pred_start": "2026-11-17",
+  "pred_end": "2026-12-17",
+  "pred_date": "2026-12-16"
 }
