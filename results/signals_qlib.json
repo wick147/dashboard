@@ -1,294 +1,294 @@
 {
   "mode": "qlib",
-  "updated_at": "2026-12-25T15:55:59.742046+08:00",
+  "updated_at": "2026-12-28T16:37:54.871136+08:00",
   "h5": [
     {
-      "code": "SH601825",
-      "name": "沪农商行",
-      "rank_score": 0.0761
+      "code": "SH600519",
+      "name": "贵州茅台",
+      "rank_score": 0.0859
     },
     {
       "code": "SZ000157",
       "name": "中联重科",
-      "rank_score": 0.0595
+      "rank_score": 0.0803
     },
     {
-      "code": "SZ002001",
-      "name": "新 和 成",
-      "rank_score": 0.0586
+      "code": "SH601825",
+      "name": "沪农商行",
+      "rank_score": 0.0776
     },
     {
-      "code": "SH600919",
-      "name": "江苏银行",
-      "rank_score": 0.0538
+      "code": "SZ002938",
+      "name": "鹏鼎控股",
+      "rank_score": 0.0726
     },
     {
-      "code": "SH601669",
-      "name": "中国电建",
-      "rank_score": 0.0536
+      "code": "SH600183",
+      "name": "生益科技",
+      "rank_score": 0.0718
     },
     {
-      "code": "SH601018",
-      "name": "宁波港",
-      "rank_score": 0.0534
+      "code": "SH603228",
+      "name": "景旺电子",
+      "rank_score": 0.0698
     },
     {
-      "code": "SH600926",
-      "name": "杭州银行",
-      "rank_score": 0.052
+      "code": "SZ002463",
+      "name": "沪电股份",
+      "rank_score": 0.0646
     },
     {
-      "code": "SH601868",
-      "name": "中国能建",
-      "rank_score": 0.0512
+      "code": "SH601818",
+      "name": "光大银行",
+      "rank_score": 0.0636
     },
     {
-      "code": "SH601600",
-      "name": "中国铝业",
-      "rank_score": 0.0494
+      "code": "SH600015",
+      "name": "华夏银行",
+      "rank_score": 0.0617
     },
     {
-      "code": "SH601816",
-      "name": "京沪高铁",
-      "rank_score": 0.0489
+      "code": "SZ002384",
+      "name": "东山精密",
+      "rank_score": 0.0615
     }
   ],
   "h10": [
     {
       "code": "SH600660",
       "name": "福耀玻璃",
-      "rank_score": 0.0898
+      "rank_score": 0.0994
+    },
+    {
+      "code": "SH600519",
+      "name": "贵州茅台",
+      "rank_score": 0.0799
     },
     {
       "code": "SH601825",
       "name": "沪农商行",
-      "rank_score": 0.0833
-    },
-    {
-      "code": "SH600519",
-      "name": "贵州茅台",
-      "rank_score": 0.075
-    },
-    {
-      "code": "SH601018",
-      "name": "宁波港",
-      "rank_score": 0.0724
-    },
-    {
-      "code": "SH600066",
-      "name": "宇通客车",
-      "rank_score": 0.0713
-    },
-    {
-      "code": "SZ000157",
-      "name": "中联重科",
-      "rank_score": 0.0687
-    },
-    {
-      "code": "SZ002001",
-      "name": "新 和 成",
-      "rank_score": 0.0685
-    },
-    {
-      "code": "SH601816",
-      "name": "京沪高铁",
-      "rank_score": 0.0558
-    },
-    {
-      "code": "SH600018",
-      "name": "上港集团",
-      "rank_score": 0.0547
-    },
-    {
-      "code": "SH600025",
-      "name": "华能水电",
-      "rank_score": 0.0529
-    }
-  ],
-  "h20": [
-    {
-      "code": "SH601018",
-      "name": "宁波港",
-      "rank_score": 0.1093
-    },
-    {
-      "code": "SH600900",
-      "name": "长江电力",
-      "rank_score": 0.1003
-    },
-    {
-      "code": "SH600660",
-      "name": "福耀玻璃",
-      "rank_score": 0.0988
-    },
-    {
-      "code": "SH600519",
-      "name": "贵州茅台",
-      "rank_score": 0.0956
-    },
-    {
-      "code": "SZ001965",
-      "name": "招商公路",
-      "rank_score": 0.0867
-    },
-    {
-      "code": "SH601816",
-      "name": "京沪高铁",
-      "rank_score": 0.0858
-    },
-    {
-      "code": "SZ000538",
-      "name": "云南白药",
-      "rank_score": 0.082
-    },
-    {
-      "code": "SH601998",
-      "name": "中信银行",
-      "rank_score": 0.0797
+      "rank_score": 0.0784
     },
     {
       "code": "SH600887",
       "name": "伊利股份",
-      "rank_score": 0.077
+      "rank_score": 0.0779
+    },
+    {
+      "code": "SZ000157",
+      "name": "中联重科",
+      "rank_score": 0.0745
+    },
+    {
+      "code": "SH601818",
+      "name": "光大银行",
+      "rank_score": 0.0703
+    },
+    {
+      "code": "SH600025",
+      "name": "华能水电",
+      "rank_score": 0.0698
+    },
+    {
+      "code": "SH601766",
+      "name": "中国中车",
+      "rank_score": 0.0682
+    },
+    {
+      "code": "SZ002352",
+      "name": "顺丰控股",
+      "rank_score": 0.067
+    },
+    {
+      "code": "SH601728",
+      "name": "中国电信",
+      "rank_score": 0.0667
+    }
+  ],
+  "h20": [
+    {
+      "code": "SH600660",
+      "name": "福耀玻璃",
+      "rank_score": 0.1254
+    },
+    {
+      "code": "SH600519",
+      "name": "贵州茅台",
+      "rank_score": 0.1107
+    },
+    {
+      "code": "SZ301377",
+      "name": "鼎泰高科",
+      "rank_score": 0.1042
+    },
+    {
+      "code": "SZ001309",
+      "name": "德明利",
+      "rank_score": 0.099
+    },
+    {
+      "code": "SZ000538",
+      "name": "云南白药",
+      "rank_score": 0.0988
+    },
+    {
+      "code": "SH600887",
+      "name": "伊利股份",
+      "rank_score": 0.0946
     },
     {
       "code": "SZ000001",
       "name": "平安银行",
-      "rank_score": 0.0721
+      "rank_score": 0.0928
+    },
+    {
+      "code": "SZ002142",
+      "name": "宁波银行",
+      "rank_score": 0.0922
+    },
+    {
+      "code": "SZ002352",
+      "name": "顺丰控股",
+      "rank_score": 0.0892
+    },
+    {
+      "code": "SZ001965",
+      "name": "招商公路",
+      "rank_score": 0.0892
     }
   ],
   "feature_importance": {
     "h5": [
       {
         "feature": "STD20",
-        "importance": 467.7454
+        "importance": 478.3251
       },
       {
         "feature": "CORD60",
-        "importance": 406.4202
+        "importance": 431.9916
       },
       {
         "feature": "STD10",
-        "importance": 332.515
+        "importance": 322.8407
       },
       {
         "feature": "MAX30",
-        "importance": 310.1141
+        "importance": 299.5791
       },
       {
         "feature": "STD30",
-        "importance": 307.8608
+        "importance": 287.4113
       },
       {
         "feature": "WVMA60",
-        "importance": 268.032
-      },
-      {
-        "feature": "STD60",
-        "importance": 266.9062
+        "importance": 280.5524
       },
       {
         "feature": "ROC60",
-        "importance": 261.7002
+        "importance": 275.5945
+      },
+      {
+        "feature": "RSQR60",
+        "importance": 271.9526
+      },
+      {
+        "feature": "STD60",
+        "importance": 258.5298
       },
       {
         "feature": "QTLU60",
-        "importance": 239.3709
-      },
-      {
-        "feature": "CORR10",
-        "importance": 238.2629
+        "importance": 238.4702
       }
     ],
     "h10": [
       {
         "feature": "CORD60",
-        "importance": 681.814
+        "importance": 741.169
       },
       {
         "feature": "STD20",
-        "importance": 650.7149
-      },
-      {
-        "feature": "IMIN60",
-        "importance": 546.2119
+        "importance": 656.4648
       },
       {
         "feature": "ROC60",
-        "importance": 529.0503
+        "importance": 561.0187
       },
       {
-        "feature": "WVMA60",
-        "importance": 481.8258
+        "feature": "IMIN60",
+        "importance": 544.6713
       },
       {
         "feature": "QTLU60",
-        "importance": 465.0849
+        "importance": 521.1936
       },
       {
-        "feature": "IMXD60",
-        "importance": 456.2221
-      },
-      {
-        "feature": "WVMA30",
-        "importance": 444.4218
+        "feature": "WVMA60",
+        "importance": 478.8799
       },
       {
         "feature": "STD30",
-        "importance": 438.8232
+        "importance": 446.3733
       },
       {
-        "feature": "STD60",
-        "importance": 347.1854
+        "feature": "IMXD60",
+        "importance": 430.4665
+      },
+      {
+        "feature": "WVMA30",
+        "importance": 382.4852
+      },
+      {
+        "feature": "RSQR60",
+        "importance": 349.1071
       }
     ],
     "h20": [
       {
         "feature": "CORD60",
-        "importance": 1151.5254
+        "importance": 1152.9351
       },
       {
         "feature": "STD20",
-        "importance": 951.4639
-      },
-      {
-        "feature": "IMIN60",
-        "importance": 934.0825
+        "importance": 913.198
       },
       {
         "feature": "STD30",
-        "importance": 798.0804
+        "importance": 844.4215
       },
       {
-        "feature": "IMXD60",
-        "importance": 772.6189
+        "feature": "IMIN60",
+        "importance": 823.9555
       },
       {
         "feature": "WVMA60",
-        "importance": 733.9323
+        "importance": 762.0083
+      },
+      {
+        "feature": "IMXD60",
+        "importance": 734.987
       },
       {
         "feature": "CNTN60",
-        "importance": 671.6532
-      },
-      {
-        "feature": "CORR60",
-        "importance": 566.5728
+        "importance": 631.8436
       },
       {
         "feature": "STD60",
-        "importance": 547.3567
+        "importance": 578.1009
+      },
+      {
+        "feature": "CORR60",
+        "importance": 577.0008
       },
       {
         "feature": "ROC60",
-        "importance": 520.8585
+        "importance": 529.479
       }
     ]
   },
   "error": null,
   "train_start": "2020-01-01",
-  "train_end": "2026-10-26",
-  "pred_start": "2026-11-25",
-  "pred_end": "2026-12-25",
-  "pred_date": "2026-12-21"
+  "train_end": "2026-10-29",
+  "pred_start": "2026-11-28",
+  "pred_end": "2026-12-28",
+  "pred_date": "2026-12-25"
 }
