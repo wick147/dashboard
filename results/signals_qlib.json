@@ -1,160 +1,160 @@
 {
   "mode": "qlib",
-  "updated_at": "2026-12-29T16:43:46.677250+08:00",
+  "updated_at": "2026-12-30T16:18:45.246497+08:00",
   "h5": [
     {
-      "code": "SH601728",
-      "name": "中国电信",
-      "rank_score": 0.0912
-    },
-    {
-      "code": "SH600183",
-      "name": "生益科技",
-      "rank_score": 0.077
-    },
-    {
-      "code": "SH600519",
-      "name": "贵州茅台",
-      "rank_score": 0.073
-    },
-    {
-      "code": "SZ002463",
-      "name": "沪电股份",
-      "rank_score": 0.0713
+      "code": "SH601825",
+      "name": "沪农商行",
+      "rank_score": 0.0836
     },
     {
       "code": "SH600660",
       "name": "福耀玻璃",
-      "rank_score": 0.0657
+      "rank_score": 0.0794
+    },
+    {
+      "code": "SH600519",
+      "name": "贵州茅台",
+      "rank_score": 0.075
     },
     {
       "code": "SZ000157",
       "name": "中联重科",
-      "rank_score": 0.0589
+      "rank_score": 0.0607
     },
     {
-      "code": "SH601825",
-      "name": "沪农商行",
-      "rank_score": 0.0578
+      "code": "SH601328",
+      "name": "交通银行",
+      "rank_score": 0.0584
     },
     {
-      "code": "SH601229",
-      "name": "上海银行",
-      "rank_score": 0.0575
-    },
-    {
-      "code": "SH600015",
-      "name": "华夏银行",
+      "code": "SH601728",
+      "name": "中国电信",
       "rank_score": 0.0573
     },
     {
       "code": "SH600926",
       "name": "杭州银行",
-      "rank_score": 0.057
+      "rank_score": 0.0571
+    },
+    {
+      "code": "SH601318",
+      "name": "中国平安",
+      "rank_score": 0.0571
+    },
+    {
+      "code": "SH600989",
+      "name": "宝丰能源",
+      "rank_score": 0.0539
+    },
+    {
+      "code": "SH600015",
+      "name": "华夏银行",
+      "rank_score": 0.0539
     }
   ],
   "h10": [
     {
       "code": "SH600519",
       "name": "贵州茅台",
-      "rank_score": 0.0891
+      "rank_score": 0.0853
     },
     {
-      "code": "SZ000708",
-      "name": "中信特钢",
-      "rank_score": 0.0815
+      "code": "SH601818",
+      "name": "光大银行",
+      "rank_score": 0.0781
     },
     {
       "code": "SH600887",
       "name": "伊利股份",
-      "rank_score": 0.0776
-    },
-    {
-      "code": "SH601728",
-      "name": "中国电信",
-      "rank_score": 0.0759
-    },
-    {
-      "code": "SH600660",
-      "name": "福耀玻璃",
-      "rank_score": 0.0753
-    },
-    {
-      "code": "SH601018",
-      "name": "宁波港",
-      "rank_score": 0.0725
-    },
-    {
-      "code": "SZ000538",
-      "name": "云南白药",
-      "rank_score": 0.0718
+      "rank_score": 0.078
     },
     {
       "code": "SH601825",
       "name": "沪农商行",
-      "rank_score": 0.0621
+      "rank_score": 0.0751
     },
     {
-      "code": "SZ000157",
-      "name": "中联重科",
-      "rank_score": 0.0616
+      "code": "SZ000538",
+      "name": "云南白药",
+      "rank_score": 0.0705
     },
     {
-      "code": "SH601881",
-      "name": "中国银河",
-      "rank_score": 0.0609
+      "code": "SH601318",
+      "name": "中国平安",
+      "rank_score": 0.0682
+    },
+    {
+      "code": "SH600025",
+      "name": "华能水电",
+      "rank_score": 0.0655
+    },
+    {
+      "code": "SH601166",
+      "name": "兴业银行",
+      "rank_score": 0.0615
+    },
+    {
+      "code": "SH600016",
+      "name": "民生银行",
+      "rank_score": 0.0594
+    },
+    {
+      "code": "SH600036",
+      "name": "招商银行",
+      "rank_score": 0.0585
     }
   ],
   "h20": [
     {
       "code": "SH600519",
       "name": "贵州茅台",
-      "rank_score": 0.1192
-    },
-    {
-      "code": "SH600660",
-      "name": "福耀玻璃",
-      "rank_score": 0.1148
+      "rank_score": 0.1205
     },
     {
       "code": "SH600887",
       "name": "伊利股份",
-      "rank_score": 0.1063
+      "rank_score": 0.1137
+    },
+    {
+      "code": "SH601818",
+      "name": "光大银行",
+      "rank_score": 0.1032
     },
     {
       "code": "SZ000538",
       "name": "云南白药",
-      "rank_score": 0.1059
-    },
-    {
-      "code": "SZ000708",
-      "name": "中信特钢",
-      "rank_score": 0.1005
+      "rank_score": 0.0887
     },
     {
       "code": "SZ000157",
       "name": "中联重科",
-      "rank_score": 0.0955
+      "rank_score": 0.0871
     },
     {
-      "code": "SZ002001",
-      "name": "新 和 成",
-      "rank_score": 0.084
+      "code": "SH600015",
+      "name": "华夏银行",
+      "rank_score": 0.0857
     },
     {
-      "code": "SZ002352",
-      "name": "顺丰控股",
-      "rank_score": 0.0815
+      "code": "SH600036",
+      "name": "招商银行",
+      "rank_score": 0.0856
     },
     {
-      "code": "SH601018",
-      "name": "宁波港",
-      "rank_score": 0.081
+      "code": "SZ000333",
+      "name": "美的集团",
+      "rank_score": 0.0841
     },
     {
       "code": "SH601006",
       "name": "大秦铁路",
-      "rank_score": 0.0786
+      "rank_score": 0.0826
+    },
+    {
+      "code": "SH600741",
+      "name": "华域汽车",
+      "rank_score": 0.0801
     }
   ],
   "feature_importance": {
@@ -287,8 +287,8 @@
   },
   "error": null,
   "train_start": "2020-01-01",
-  "train_end": "2026-10-30",
-  "pred_start": "2026-11-29",
-  "pred_end": "2026-12-29",
-  "pred_date": "2026-12-28"
+  "train_end": "2026-10-31",
+  "pred_start": "2026-11-30",
+  "pred_end": "2026-12-30",
+  "pred_date": "2026-12-29"
 }
